@@ -1,7 +1,7 @@
 pipeline {
     agent any
     environment {
-        IMAGE_NAME = 'YOUR_DOCKERHUB_USERNAME/game-zone'
+        IMAGE_NAME = 'dharam3030/game-zone'
         APP_NAME   = 'game-zone'
     }
     stages {
